@@ -1,0 +1,27 @@
+{
+    "name": "Bugnatics/go-to-top-button",
+    "description": "Display a button at the right botton, click on button to go to top",
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3",
+        "magento/framework": "103.0.*"
+    },
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": [
+        "proprietary"
+    ],
+    "authors": [
+        {
+            "name" : "Bugnatics",
+            "email" : "tech@bugnatics.com"
+        }
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Bugnatics\\GoToTopButton\\": ""
+        }
+    }
+}
